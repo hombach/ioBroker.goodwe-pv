@@ -36,6 +36,7 @@ const utils = __importStar(require("@iobroker/adapter-core"));
 const goodWeTypes_js_1 = require("./lib/goodWeTypes.js");
 const goodWeUdp_js_1 = require("./lib/goodWeUdp.js");
 const projectUtils_js_1 = require("./lib/projectUtils.js");
+const stateRoles_js_1 = require("./lib/stateRoles.js");
 class Goodwe extends utils.Adapter {
     inverter = new goodWeUdp_js_1.GoodWeUdp(this);
     projectUtils = new projectUtils_js_1.ProjectUtils(this);
@@ -52,6 +53,7 @@ class Goodwe extends utils.Adapter {
             this.log.error(`Invalid pollCycle value: ${String(this.config.pollCycle)}. Must be between 10 and 3600 seconds. Adapter stopped.`);
             return;
         }
+        await (0, stateRoles_js_1.refineExistingStateRoles)(this);
         this.inverter.Connect(this.config.ipAddr, 8899);
         this.myTimer();
         if (this.supportsFeature && this.supportsFeature("PLUGINS")) {
@@ -92,15 +94,15 @@ class Goodwe extends utils.Adapter {
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.ModbusProtocolVersion`, di.ModbusProtocolVersion, `Modbus Protocol Version`);
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.RatedPower`, di.RatedPower, `Rated Power`, `W`, `value.power`);
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.AcOutputType`, di.AcOutputType, `AC Output Type`);
-        void this.projectUtils.checkAndSetValue(`DeviceInfo.SerialNumber`, di.SerialNumber, `Serial Number`);
+        void this.projectUtils.checkAndSetValue(`DeviceInfo.SerialNumber`, di.SerialNumber, `Serial Number`, `info.serial`);
         void this.projectUtils.checkAndSetValue(`DeviceInfo.DeviceType`, di.DeviceType, `Device Type`);
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.DSP1_SW_Version`, di.DSP1_SoftwareVersion, `DSP1 Software Version`);
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.DSP2_SW_Version`, di.DSP2_SoftwareVersion, `DSP2 Software Version`);
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.DSP_SVN_Version`, di.DSP_SVN_Version, `DSP SVN Version`);
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.ARM_SW_Version`, di.ARM_SoftwareVersion, `ARM Software Version`);
         void this.projectUtils.checkAndSetValueNumber(`DeviceInfo.ARM_SVN_Version`, di.ARM_SVN_Version, `ARM SVN Version`);
-        void this.projectUtils.checkAndSetValue(`DeviceInfo.DSP_Int_FW_Version`, di.DSP_IntFirmwareVersion);
-        void this.projectUtils.checkAndSetValue(`DeviceInfo.ARM_Int_FW_Version`, di.ARM_IntFirmwareVersion);
+        void this.projectUtils.checkAndSetValue(`DeviceInfo.DSP_Int_FW_Version`, di.DSP_IntFirmwareVersion, `-`, `info.firmware`);
+        void this.projectUtils.checkAndSetValue(`DeviceInfo.ARM_Int_FW_Version`, di.ARM_IntFirmwareVersion, `-`, `info.firmware`);
         void this.setState("info.connection", this.inverter.Status, true);
     }
     async updateRunningData() {
@@ -170,7 +172,7 @@ class Goodwe extends utils.Adapter {
         const ec = this.inverter.ExtComData;
         await this.projectUtils.checkAndSetChannel(`ExtComData`, `ExtComData`, `goodwe-pv.png`);
         void this.projectUtils.checkAndSetValueNumber(`ExtComData.Commode`, ec.Commode, `Communication Mode`);
-        void this.projectUtils.checkAndSetValueNumber(`ExtComData.Rssi`, ec.Rssi, `Signal Strength`, undefined, `value`);
+        void this.projectUtils.checkAndSetValueNumber(`ExtComData.Rssi`, ec.Rssi, `Signal Strength`, undefined, `value.rssi`);
         void this.projectUtils.checkAndSetValueNumber(`ExtComData.ManufacturerCode`, ec.ManufacturerCode, `Manufacturer Code`);
         void this.projectUtils.checkAndSetValueNumber(`ExtComData.MeterConnectStatus`, ec.MeterConnectStatus, `Meter Connect Status`);
         void this.projectUtils.checkAndSetValueNumber(`ExtComData.MeterCommunicateStatus`, ec.MeterCommunicateStatus, `Meter Communicate Status`);
