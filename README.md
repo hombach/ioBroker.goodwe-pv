@@ -73,8 +73,7 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
-
-### **WORK IN PROGRESS**
+### 1.2.0 (2026-12-31)
 
 - (HombachC) deprecated: this adapter is no longer developed in favor of [ioBroker.goodwe](https://github.com/typhosj/ioBroker.goodwe); added a deprecation note to the README and an update message in admin
 - (HombachC) refined state roles: `ExtComData.Rssi` to `value.rssi`, `DeviceInfo.SerialNumber` to `info.serial`, `DeviceInfo.DSP_Int_FW_Version` and `DeviceInfo.ARM_Int_FW_Version` to `info.firmware` (existing objects are updated on start)
@@ -109,13 +108,6 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 ### 1.0.0 (2026-09-06)
 
 - (hombach) version for stable release
-- (hombach) updated dependencies
-
-### 0.2.4 (2026-08-07)
-
-- (hombach) add missing descriptions to DeviceInfo and BMSInfo states
-- (hombach) remove placeholder desc "-" from states without a meaningful description
-- (hombach) remove unused Rtc field from GoodWeRunningData type
 - (hombach) updated dependencies
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)

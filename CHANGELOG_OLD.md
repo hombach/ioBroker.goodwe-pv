@@ -11,6 +11,13 @@
 [![NPM](https://nodei.co/npm/iobroker.goodwe-pv.png?downloads=true)](https://nodei.co/npm/iobroker.goodwe-pv/)
 
 ## Changelog - OLD CHANGES
+## 0.2.4 (2026-08-07)
+
+- (hombach) add missing descriptions to DeviceInfo and BMSInfo states
+- (hombach) remove placeholder desc "-" from states without a meaningful description
+- (hombach) remove unused Rtc field from GoodWeRunningData type
+- (hombach) updated dependencies
+
 ## 0.2.3 (2026-07-18)
 
 - (hombach) replace deprecated role value.power.consumption with value.energy.consumed
