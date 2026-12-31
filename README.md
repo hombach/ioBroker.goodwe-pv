@@ -2,6 +2,13 @@
 
 # iobroker.goodwe-pv
 
+> [!WARNING]
+> **This adapter is no longer developed.** Please use [ioBroker.goodwe](https://github.com/typhosj/ioBroker.goodwe) instead ([adapter in the ioBroker repository](https://www.iobroker.net/#en/adapters/adapterref/iobroker.goodwe/README.md)).
+>
+> ioBroker.goodwe communicates with the same GoodWe hybrid inverters (ET, EH, BH, BT) via the local network and offers the same readings plus optional inverter control. The state IDs of ioBroker.goodwe differ from those of goodwe-pv, so scripts, visualizations and history settings that use `goodwe-pv.*` have to be adapted when switching.
+>
+> goodwe-pv remains installable, but it receives no further development.
+
 [![NPM version](https://img.shields.io/npm/v/iobroker.goodwe-pv.svg)](https://www.npmjs.com/package/iobroker.goodwe-pv)
 [![Downloads](https://img.shields.io/npm/dm/iobroker.goodwe-pv.svg)](https://www.npmjs.com/package/iobroker.goodwe-pv)
 ![node-lts](https://img.shields.io/node/v-lts/iobroker.goodwe-pv?style=flat-square)
@@ -69,6 +76,7 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 
 ### **WORK IN PROGRESS**
 
+- (HombachC) deprecated: this adapter is no longer developed in favor of [ioBroker.goodwe](https://github.com/typhosj/ioBroker.goodwe); added a deprecation note to the README and an update message in admin
 - (HombachC) refined state roles: `ExtComData.Rssi` to `value.rssi`, `DeviceInfo.SerialNumber` to `info.serial`, `DeviceInfo.DSP_Int_FW_Version` and `DeviceInfo.ARM_Int_FW_Version` to `info.firmware` (existing objects are updated on start)
 - (HombachC) updated @iobroker/testing to 6.3.4
 - (HombachC) run adapter tests on Ubuntu and Windows only (removed macOS from the GitHub Actions test matrix)

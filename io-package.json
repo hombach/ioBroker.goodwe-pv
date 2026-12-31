@@ -167,7 +167,62 @@
       "sentry": {
         "dsn": "https://51b755965e368c713f574e17296063f2@o415875.ingest.us.sentry.io/4511593856368640"
       }
-    }
+    },
+    "messages": [
+      {
+        "condition": {
+          "operand": "or",
+          "rules": [
+            "not-installed",
+            "oldVersion<=1.1.1"
+          ]
+        },
+        "title": {
+          "en": "goodwe-pv is no longer developed",
+          "de": "goodwe-pv wird nicht mehr weiterentwickelt",
+          "ru": "goodwe-pv больше не развивается",
+          "pt": "goodwe-pv já não é desenvolvido",
+          "nl": "goodwe-pv wordt niet meer verder ontwikkeld",
+          "fr": "goodwe-pv n'est plus développé",
+          "it": "goodwe-pv non viene più sviluppato",
+          "es": "goodwe-pv ya no se sigue desarrollando",
+          "pl": "goodwe-pv nie jest już rozwijany",
+          "uk": "goodwe-pv більше не розвивається",
+          "zh-cn": "goodwe-pv 不再继续开发"
+        },
+        "text": {
+          "en": "The adapter goodwe-pv is no longer developed. Please switch to the adapter goodwe, which communicates with the same GoodWe hybrid inverters (ET, EH, BH, BT) via the local network and offers the same readings plus optional inverter control. The state IDs of goodwe differ from those of goodwe-pv, so scripts, visualizations and history settings have to be adapted. goodwe-pv remains installable, but it receives no further development.",
+          "de": "Der Adapter goodwe-pv wird nicht mehr weiterentwickelt. Bitte wechsle zum Adapter goodwe, der mit denselben GoodWe-Hybridwechselrichtern (ET, EH, BH, BT) über das lokale Netzwerk kommuniziert und dieselben Messwerte sowie optional die Steuerung des Wechselrichters bietet. Die State-IDs von goodwe unterscheiden sich von denen von goodwe-pv, daher müssen Skripte, Visualisierungen und History-Einstellungen angepasst werden. goodwe-pv bleibt installierbar, wird aber nicht mehr weiterentwickelt.",
+          "ru": "Адаптер goodwe-pv больше не развивается. Пожалуйста, перейдите на адаптер goodwe, который работает с теми же гибридными инверторами GoodWe (ET, EH, BH, BT) через локальную сеть и предоставляет те же показания, а также опциональное управление инвертором. Идентификаторы состояний goodwe отличаются от goodwe-pv, поэтому скрипты, визуализации и настройки истории нужно адаптировать. goodwe-pv остаётся доступным для установки, но больше не развивается.",
+          "pt": "O adaptador goodwe-pv já não é desenvolvido. Mude para o adaptador goodwe, que comunica com os mesmos inversores híbridos GoodWe (ET, EH, BH, BT) através da rede local e oferece as mesmas leituras, além do controlo opcional do inversor. Os IDs dos estados do goodwe são diferentes dos do goodwe-pv, pelo que scripts, visualizações e definições de histórico têm de ser adaptados. O goodwe-pv continua instalável, mas já não é desenvolvido.",
+          "nl": "De adapter goodwe-pv wordt niet meer verder ontwikkeld. Stap over op de adapter goodwe, die via het lokale netwerk met dezelfde GoodWe-hybride omvormers (ET, EH, BH, BT) communiceert en dezelfde meetwaarden plus optionele besturing van de omvormer biedt. De state-ID's van goodwe verschillen van die van goodwe-pv, dus scripts, visualisaties en history-instellingen moeten worden aangepast. goodwe-pv blijft installeerbaar, maar wordt niet meer verder ontwikkeld.",
+          "fr": "L'adaptateur goodwe-pv n'est plus développé. Veuillez passer à l'adaptateur goodwe, qui communique avec les mêmes onduleurs hybrides GoodWe (ET, EH, BH, BT) via le réseau local et offre les mêmes mesures ainsi qu'un contrôle optionnel de l'onduleur. Les ID d'états de goodwe diffèrent de ceux de goodwe-pv, les scripts, visualisations et réglages d'historique doivent donc être adaptés. goodwe-pv reste installable, mais n'est plus développé.",
+          "it": "L'adapter goodwe-pv non viene più sviluppato. Passa all'adapter goodwe, che comunica con gli stessi inverter ibridi GoodWe (ET, EH, BH, BT) tramite la rete locale e offre le stesse letture più il controllo opzionale dell'inverter. Gli ID degli stati di goodwe sono diversi da quelli di goodwe-pv, quindi script, visualizzazioni e impostazioni della history devono essere adattati. goodwe-pv rimane installabile, ma non viene più sviluppato.",
+          "es": "El adaptador goodwe-pv ya no se sigue desarrollando. Cambia al adaptador goodwe, que se comunica con los mismos inversores híbridos GoodWe (ET, EH, BH, BT) a través de la red local y ofrece las mismas lecturas además del control opcional del inversor. Los ID de estado de goodwe difieren de los de goodwe-pv, por lo que hay que adaptar scripts, visualizaciones y ajustes de history. goodwe-pv sigue siendo instalable, pero ya no se sigue desarrollando.",
+          "pl": "Adapter goodwe-pv nie jest już rozwijany. Przejdź na adapter goodwe, który komunikuje się z tymi samymi hybrydowymi falownikami GoodWe (ET, EH, BH, BT) przez sieć lokalną i udostępnia te same odczyty oraz opcjonalne sterowanie falownikiem. Identyfikatory stanów goodwe różnią się od goodwe-pv, dlatego skrypty, wizualizacje i ustawienia historii trzeba dostosować. goodwe-pv pozostaje dostępny do instalacji, ale nie jest już rozwijany.",
+          "uk": "Адаптер goodwe-pv більше не розвивається. Будь ласка, перейдіть на адаптер goodwe, який працює з тими самими гібридними інверторами GoodWe (ET, EH, BH, BT) через локальну мережу та надає ті самі показники, а також опціональне керування інвертором. Ідентифікатори станів goodwe відрізняються від goodwe-pv, тому скрипти, візуалізації та налаштування історії потрібно адаптувати. goodwe-pv залишається доступним для встановлення, але більше не розвивається.",
+          "zh-cn": "适配器 goodwe-pv 不再继续开发。请改用适配器 goodwe，它通过本地网络与相同的 GoodWe 混合逆变器（ET、EH、BH、BT）通信，提供相同的读数以及可选的逆变器控制。goodwe 的状态 ID 与 goodwe-pv 不同，因此需要调整脚本、可视化和历史记录设置。goodwe-pv 仍可安装，但不再继续开发。"
+        },
+        "link": "https://github.com/typhosj/ioBroker.goodwe",
+        "linkText": {
+          "en": "ioBroker.goodwe on GitHub",
+          "de": "ioBroker.goodwe auf GitHub",
+          "ru": "ioBroker.goodwe на GitHub",
+          "pt": "ioBroker.goodwe no GitHub",
+          "nl": "ioBroker.goodwe op GitHub",
+          "fr": "ioBroker.goodwe sur GitHub",
+          "it": "ioBroker.goodwe su GitHub",
+          "es": "ioBroker.goodwe en GitHub",
+          "pl": "ioBroker.goodwe na GitHubie",
+          "uk": "ioBroker.goodwe на GitHub",
+          "zh-cn": "GitHub 上的 ioBroker.goodwe"
+        },
+        "level": "warn",
+        "buttons": [
+          "ok"
+        ]
+      }
+    ]
   },
   "native": {
     "ipAddr": "127.0.0.1",
