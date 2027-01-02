@@ -73,6 +73,10 @@ If you enjoyed this project — or just feeling generous, consider buying me a b
 	Placeholder for the next version (at the beginning of the line):
 	### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (HombachC) raised minimum Node.js version to 22.22.2 (required by js-controller 8)
+
 ### 1.2.0 (2026-12-31)
 
 - (HombachC) deprecated: this adapter is no longer developed in favor of [ioBroker.goodwe](https://github.com/typhosj/ioBroker.goodwe); added a deprecation note to the README and an update message in admin
